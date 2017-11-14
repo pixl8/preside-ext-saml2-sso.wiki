@@ -2,6 +2,6 @@ Welcome to the preside-ext-saml2-sso wiki! This wiki should contain all you need
 
 * [[Installation]]
 * [[Setting up and securing credentials]]
-* [[Working with Preside as a Service Provider (SP)]]
 * [[Working with Preside as an Identity Provider (IDP)]]
+* [[Working with Preside as a Service Provider (SP)]]
 * [[Troubleshooting]]
