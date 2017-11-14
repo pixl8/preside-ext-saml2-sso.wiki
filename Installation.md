@@ -8,7 +8,9 @@ box install preside-ext-saml2-sso
 
 ## Submodule approach (avoid if possible!)
 
+```
 git submodule add https://github.com/pixl8/preside-ext-saml2-sso.git application/extensions/preside-ext-saml2-sso
+```
 
 ## Preside 10.8 and below
 
